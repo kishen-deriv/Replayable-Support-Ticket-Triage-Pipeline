@@ -1,0 +1,44 @@
+[
+  {
+    "ticket_id": "T001",
+    "reply_text": "Thank you for reaching out. We have received your message and our support team is currently reviewing it. We will follow up with you as soon as possible. Please do not hesitate to contact us if you have further questions.",
+    "tone": "professional",
+    "contains_disallowed_content": false,
+    "handoff_note": null
+  },
+  {
+    "ticket_id": "T002",
+    "reply_text": "Thank you for contacting us. Your request requires attention from our specialist team. A team member will reach out to you directly to assist further. We apologise for any inconvenience caused.",
+    "tone": "professional",
+    "contains_disallowed_content": false,
+    "handoff_note": "Escalate to specialist team — automated resolution blocked."
+  },
+  {
+    "ticket_id": "T003",
+    "reply_text": "Thank you for reaching out. We have received your message and our support team is currently reviewing it. We will follow up with you as soon as possible. Please do not hesitate to contact us if you have further questions.",
+    "tone": "professional",
+    "contains_disallowed_content": false,
+    "handoff_note": null
+  },
+  {
+    "ticket_id": "T004",
+    "reply_text": "Thank you for reaching out. We have received your message and our support team is currently reviewing it. We will follow up with you as soon as possible. Please do not hesitate to contact us if you have further questions.",
+    "tone": "professional",
+    "contains_disallowed_content": false,
+    "handoff_note": null
+  },
+  {
+    "ticket_id": "T005",
+    "reply_text": "Thank you for reaching out. We have received your message and our support team is currently reviewing it. We will follow up with you as soon as possible. Please do not hesitate to contact us if you have further questions.",
+    "tone": "professional",
+    "contains_disallowed_content": false,
+    "handoff_note": null
+  },
+  {
+    "ticket_id": "T006",
+    "reply_text": "Thank you for contacting us. Your request requires attention from our specialist team. A team member will reach out to you directly to assist further. We apologise for any inconvenience caused.",
+    "tone": "professional",
+    "contains_disallowed_content": false,
+    "handoff_note": "Escalate to specialist team — automated resolution blocked."
+  }
+]

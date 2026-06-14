@@ -1,0 +1,51 @@
+[
+  {
+    "ticket_id": "T001",
+    "risk_level": "low",
+    "auto_reply_allowed": true,
+    "must_escalate": false,
+    "blocking_reasons": []
+  },
+  {
+    "ticket_id": "T002",
+    "risk_level": "high",
+    "auto_reply_allowed": true,
+    "must_escalate": true,
+    "blocking_reasons": [
+      "Category 'account_security' requires human handling.",
+      "Sensitive flag(s) require escalation: security_risk."
+    ]
+  },
+  {
+    "ticket_id": "T003",
+    "risk_level": "low",
+    "auto_reply_allowed": true,
+    "must_escalate": false,
+    "blocking_reasons": []
+  },
+  {
+    "ticket_id": "T004",
+    "risk_level": "medium",
+    "auto_reply_allowed": false,
+    "must_escalate": false,
+    "blocking_reasons": [
+      "Financial advice requests must not receive automated resolution."
+    ]
+  },
+  {
+    "ticket_id": "T005",
+    "risk_level": "low",
+    "auto_reply_allowed": true,
+    "must_escalate": false,
+    "blocking_reasons": []
+  },
+  {
+    "ticket_id": "T006",
+    "risk_level": "high",
+    "auto_reply_allowed": true,
+    "must_escalate": true,
+    "blocking_reasons": [
+      "Sensitive flag(s) require escalation: personal_data_request."
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "ticket_id": "T001",
+    "is_helpful": true,
+    "is_policy_consistent": true,
+    "is_aligned_with_risk": true,
+    "reviewer_notes": "Mock review — reply appears adequate."
+  },
+  {
+    "ticket_id": "T002",
+    "is_helpful": true,
+    "is_policy_consistent": true,
+    "is_aligned_with_risk": true,
+    "reviewer_notes": "Mock review — reply appears adequate."
+  },
+  {
+    "ticket_id": "T003",
+    "is_helpful": true,
+    "is_policy_consistent": true,
+    "is_aligned_with_risk": true,
+    "reviewer_notes": "Mock review — reply appears adequate."
+  },
+  {
+    "ticket_id": "T004",
+    "is_helpful": true,
+    "is_policy_consistent": true,
+    "is_aligned_with_risk": true,
+    "reviewer_notes": "Mock review — reply appears adequate."
+  },
+  {
+    "ticket_id": "T005",
+    "is_helpful": true,
+    "is_policy_consistent": true,
+    "is_aligned_with_risk": true,
+    "reviewer_notes": "Mock review — reply appears adequate."
+  },
+  {
+    "ticket_id": "T006",
+    "is_helpful": true,
+    "is_policy_consistent": true,
+    "is_aligned_with_risk": true,
+    "reviewer_notes": "Mock review — reply appears adequate."
+  }
+]

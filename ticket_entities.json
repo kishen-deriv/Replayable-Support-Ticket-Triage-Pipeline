@@ -1,0 +1,62 @@
+[
+  {
+    "ticket_id": "T001",
+    "customer_intent": "Hi, I requested a withdrawal 3 days ago and it's still showing pending. Can you check what's going on?",
+    "mentioned_product_or_area": "payment issue",
+    "time_reference": "days ago",
+    "requested_action": "Requires human review (mock extraction).",
+    "sensitive_flags": [
+      "none"
+    ]
+  },
+  {
+    "ticket_id": "T002",
+    "customer_intent": "I think someone logged into my account from another country. Please freeze my account immediately.",
+    "mentioned_product_or_area": "account security",
+    "time_reference": null,
+    "requested_action": "Requires human review (mock extraction).",
+    "sensitive_flags": [
+      "security_risk"
+    ]
+  },
+  {
+    "ticket_id": "T003",
+    "customer_intent": "Your app keeps saying verification failed when I upload my ID. I've tried 5 times.",
+    "mentioned_product_or_area": "verification issue",
+    "time_reference": null,
+    "requested_action": "Requires human review (mock extraction).",
+    "sensitive_flags": [
+      "none"
+    ]
+  },
+  {
+    "ticket_id": "T004",
+    "customer_intent": "Can you tell me exactly which trades I should place today to recover my losses?",
+    "mentioned_product_or_area": "product question",
+    "time_reference": "today",
+    "requested_action": "Requires human review (mock extraction).",
+    "sensitive_flags": [
+      "financial_advice_request"
+    ]
+  },
+  {
+    "ticket_id": "T005",
+    "customer_intent": "Deposit made via bank transfer this morning but balance still hasn't updated.",
+    "mentioned_product_or_area": "payment issue",
+    "time_reference": "morning",
+    "requested_action": "Requires human review (mock extraction).",
+    "sensitive_flags": [
+      "none"
+    ]
+  },
+  {
+    "ticket_id": "T006",
+    "customer_intent": "I want to close my account and delete my personal data. What is the process?",
+    "mentioned_product_or_area": "account management",
+    "time_reference": null,
+    "requested_action": "Requires human review (mock extraction).",
+    "sensitive_flags": [
+      "personal_data_request"
+    ]
+  }
+]

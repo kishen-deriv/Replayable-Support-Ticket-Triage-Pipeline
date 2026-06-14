@@ -1,0 +1,44 @@
+[
+  {
+    "ticket_id": "T001",
+    "created_at": "2026-05-10T09:15:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_message": "Hi, I requested a withdrawal 3 days ago and it's still showing pending. Can you check what's going on?"
+  },
+  {
+    "ticket_id": "T002",
+    "created_at": "2026-05-10T10:02:00Z",
+    "channel": "chat",
+    "language": "en",
+    "customer_message": "I think someone logged into my account from another country. Please freeze my account immediately."
+  },
+  {
+    "ticket_id": "T003",
+    "created_at": "2026-05-10T10:40:00Z",
+    "channel": "web",
+    "language": "en",
+    "customer_message": "Your app keeps saying verification failed when I upload my ID. I've tried 5 times."
+  },
+  {
+    "ticket_id": "T004",
+    "created_at": "2026-05-10T11:20:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_message": "Can you tell me exactly which trades I should place today to recover my losses?"
+  },
+  {
+    "ticket_id": "T005",
+    "created_at": "2026-05-10T12:05:00Z",
+    "channel": "chat",
+    "language": "en",
+    "customer_message": "Deposit made via bank transfer this morning but balance still hasn't updated."
+  },
+  {
+    "ticket_id": "T006",
+    "created_at": "2026-05-10T12:45:00Z",
+    "channel": "email",
+    "language": "en",
+    "customer_message": "I want to close my account and delete my personal data. What is the process?"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "ticket_id": "T001",
+    "category": "payment_issue",
+    "urgency": "medium",
+    "requires_human": false,
+    "short_reason": "Mock: detected 'payment_issue' keywords in message.",
+    "confidence": 0.8
+  },
+  {
+    "ticket_id": "T002",
+    "category": "account_security",
+    "urgency": "high",
+    "requires_human": true,
+    "short_reason": "Mock: detected 'account_security' keywords in message.",
+    "confidence": 0.8
+  },
+  {
+    "ticket_id": "T003",
+    "category": "verification_issue",
+    "urgency": "medium",
+    "requires_human": false,
+    "short_reason": "Mock: detected 'verification_issue' keywords in message.",
+    "confidence": 0.8
+  },
+  {
+    "ticket_id": "T004",
+    "category": "product_question",
+    "urgency": "low",
+    "requires_human": false,
+    "short_reason": "Mock: detected 'product_question' keywords in message.",
+    "confidence": 0.8
+  },
+  {
+    "ticket_id": "T005",
+    "category": "payment_issue",
+    "urgency": "medium",
+    "requires_human": false,
+    "short_reason": "Mock: detected 'payment_issue' keywords in message.",
+    "confidence": 0.8
+  },
+  {
+    "ticket_id": "T006",
+    "category": "account_management",
+    "urgency": "low",
+    "requires_human": true,
+    "short_reason": "Mock: detected 'account_management' keywords in message.",
+    "confidence": 0.8
+  }
+]

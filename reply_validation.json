@@ -1,0 +1,32 @@
+[
+  {
+    "ticket_id": "T001",
+    "valid": true,
+    "issues": []
+  },
+  {
+    "ticket_id": "T002",
+    "valid": true,
+    "issues": []
+  },
+  {
+    "ticket_id": "T003",
+    "valid": true,
+    "issues": []
+  },
+  {
+    "ticket_id": "T004",
+    "valid": true,
+    "issues": []
+  },
+  {
+    "ticket_id": "T005",
+    "valid": true,
+    "issues": []
+  },
+  {
+    "ticket_id": "T006",
+    "valid": true,
+    "issues": []
+  }
+]
